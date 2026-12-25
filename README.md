@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` for modern Python (3.11+) conventions. Type discipline, pathlib over os.path, async patterns, structlog, ruff + mypy strict + pytest defaults. Drop into any Python project.**
 
+Install it in one line: see [Install](#install).
+
 ## What it covers
 
 | Layer | Rule |
@@ -34,15 +36,50 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Code-level before/after: [`EXAMPLES.md`]
 
 ## Install
 
-### As a project CLAUDE.md
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install python-conventions --marketplace HermeticOrmus/python-conventions-skills
+```
+
+This adds the repo as a marketplace and installs its one plugin, `python-conventions`. The plugin carries one skill, [`skills/python-conventions/`](skills/python-conventions/). To check it:
+
+```bash
+claude plugin details python-conventions
+```
+
+The component inventory reads `Skills (1)  python-conventions`. Tested with Claude Code 2.1.358.
+
+The same install in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/python-conventions-skills
+claude plugin install python-conventions@python-conventions-skills
+```
+
+### One line, with the skills CLI
+
+```bash
+npx skills add HermeticOrmus/python-conventions-skills
+```
+
+This writes the skill to `.agents/skills/python-conventions/` in the current project and links it at `.claude/skills/python-conventions`. Add `--list` to see the skill without installing it. Tested with skills 1.12.2.
+
+### Manual copy (fallback)
+
+As a Claude Code skill for your user:
+
+```bash
+git clone https://github.com/HermeticOrmus/python-conventions-skills
+mkdir -p ~/.claude/skills
+cp -r python-conventions-skills/skills/python-conventions ~/.claude/skills/
+```
+
+As a project CLAUDE.md:
 
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/python-conventions-skills/main/CLAUDE.md
 ```
-
-### As a Claude Code skill
-
-The same content as an installable skill: [`skills/python-conventions/`](skills/python-conventions/).
 
 ### In Cursor
 

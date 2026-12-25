@@ -1,0 +1,15 @@
+{
+  "name": "python-conventions-skills",
+  "description": "Modern Python (3.11+) conventions for Claude Code, as one plugin with one skill.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "python-conventions",
+      "source": "./",
+      "description": "Modern Python (3.11+) conventions as a skill: type discipline, pathlib, async patterns, structlog, ruff, mypy strict and pytest defaults."
+    }
+  ]
+}
