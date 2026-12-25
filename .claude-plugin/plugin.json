@@ -1,0 +1,12 @@
+{
+  "name": "python-conventions",
+  "description": "Modern Python (3.11+) conventions as a skill: type discipline, pathlib, async patterns, structlog, ruff, mypy strict and pytest defaults.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/python-conventions-skills",
+  "repository": "https://github.com/HermeticOrmus/python-conventions-skills",
+  "license": "MIT",
+  "keywords": ["python", "conventions", "skills"]
+}
